@@ -1,0 +1,303 @@
+
+/* ===== General Styling ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 50px 7%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #202b45;
+}
+
+/* ===== Student Form ===== */
+
+.form_1 {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto 60px;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(30, 45, 80, 0.08);
+    border: 1px solid #e8ebf2;
+}
+
+.form_1::before {
+    content: "STUDENT REGISTRATION";
+    display: block;
+    margin-bottom: 30px;
+    color: #6655d9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ===== Labels ===== */
+
+#studentForm label {
+    display: block;
+    margin-bottom: 9px;
+    color: #34415c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#studentForm label:not(:first-child) {
+    margin-top: 20px;
+}
+
+/* ===== Input Fields ===== */
+
+#studentForm input,
+#studentForm select {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    outline: none;
+    background-color: #f9faff;
+    color: #26334f;
+    border: 1px solid #dce1ed;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#studentForm input:focus,
+#studentForm select:focus {
+    border-color: #7565e8;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(117, 101, 232, 0.12);
+}
+
+#studentForm select {
+    cursor: pointer;
+}
+
+#studentForm select option {
+    background-color: #ffffff;
+    color: #26334f;
+}
+
+#studentForm br {
+    display: none;
+}
+
+/* ===== Submit Button ===== */
+
+#btn {
+    width: 100%;
+    height: 49px;
+    margin-top: 28px;
+    background-color: #6655d9;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn:hover {
+    background-color: #5140c4;
+    box-shadow: 0 5px 15px rgba(102, 85, 217, 0.22);
+}
+
+#btn:active {
+    transform: scale(0.98);
+}
+
+/* ===== Student List Heading ===== */
+
+.total {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.Stu_heding {
+    margin-bottom: 25px;
+}
+
+.Stu_heding h1 {
+    color: #202b45;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.Stu_heding h1::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 4px;
+    margin-top: 10px;
+    background-color: #6655d9;
+    border-radius: 5px;
+}
+
+/* ===== Student Display Area ===== */
+
+#show {
+    min-height: 120px;
+    padding: 25px;
+    overflow-x: auto;
+    background-color: #ffffff;
+    border: 1px solid #e8ebf2;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(30, 45, 80, 0.05);
+}
+
+/* ===== Student Information ===== */
+
+#show h2,
+#show h3 {
+    margin-bottom: 12px;
+    color: #26334f;
+}
+
+#show p {
+    margin-bottom: 9px;
+    color: #68758e;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ===== Student Action Buttons ===== */
+
+#show button {
+    margin: 8px 5px 5px 0;
+    padding: 9px 15px;
+    color: #ffffff;
+    background-color: #6655d9;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#show button:hover {
+    background-color: #5140c4;
+}
+
+/* ===== Student Table ===== */
+
+#show table {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+#show th {
+    padding: 15px;
+    background-color: #f1efff;
+    color: #5140c4;
+    font-size: 13px;
+}
+
+#show td {
+    padding: 15px;
+    color: #45516b;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+#show tr:hover td {
+    background-color: #f8f7ff;
+}
+
+/* ===== Responsive Design ===== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 35px 5%;
+    }
+
+    .form_1 {
+        padding: 28px 22px;
+        margin-bottom: 45px;
+    }
+
+    .Stu_heding h1 {
+        font-size: 26px;
+    }
+
+    #show {
+        padding: 18px;
+    }
+}
+
+
+
+
+.student-card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.student-card h2 {
+    margin-bottom: 8px;
+}
+
+.student-card h3,
+.student-card h4 {
+    margin: 5px 0;
+}
+
+.delete-btn {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c62828;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .form_1 {
+        padding: 23px 17px;
+    }
+
+    #studentForm input,
+    #studentForm select {
+        height: 45px;
+    }
+
+    #btn {
+        height: 46px;
+    }
+
+    .Stu_heding h1 {
+        font-size: 24px;
+    }
+}
